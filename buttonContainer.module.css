@@ -1,0 +1,15 @@
+.buttons-container {
+  
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.button {
+  width: 45px;
+  height: 45px;
+  margin: 5px;
+  font-size: 20px;
+}
